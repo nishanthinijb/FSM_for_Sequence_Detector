@@ -6,7 +6,7 @@ To design and simulate a Finite-State-Machine-for-Sequence-Detector-1011 using V
 
 # Apparatus Required
 Vivado 2023.1
-
+ 
 # Procedure
 1.  Launch Vivado 2023.1 Open Vivado and create a new project.
 2.  Design the Verilog Code Write the Verilog code for the RAM,ROM,FIFO Create the Testbench Write a testbench to simulate the memory behavior.
